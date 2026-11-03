@@ -1,10 +1,10 @@
-import FriendsList from "@/components/FriendsList";
 import AccentButton from "@/components/AccentButton";
 import FriendsFilter from "@/components/FriendsFilter";
+import DetailFriendsList from "@/components/DetailFriendsList";
 
 export default function Friends() {
     return (
-        <div>
+        <div className="flex flex-col gap-6">
             <div className="flex items-center justify-between">
                 <h1 className="text-4xl font-bold">Friends</h1>
                 <div className="flex items-center gap-3">
@@ -15,7 +15,7 @@ export default function Friends() {
                 </div>
             </div>
             <FriendsFilter/>
-            <FriendsList/>
+            <DetailFriendsList/>
         </div>
     )
 }
