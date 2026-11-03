@@ -1,5 +1,6 @@
 import {Friend} from "@/components/FriendCard";
 import Button from "@/components/Button";
+import OnlineStatus from "@/components/OnlineStatus";
 
 type DetailFriendCardProps = {
     friend: Friend;
@@ -13,9 +14,7 @@ export default function DetailFriendCard({friend}: DetailFriendCardProps) {
                     <div
                         className="size-16 outline-3 outline-outline relative shrink-0"
                         style={{background: friend.avatarColor}}>
-                        {friend.isOnline &&
-                            <div
-                                className="bg-green-500 size-3 outline-3 outline-panel absolute right-0 bottom-0 translate-x-1/3 translate-y-1/3"/>}
+                        {friend.isOnline ? <OnlineStatus variant="online"/> : <OnlineStatus variant="offline"/>}
                     </div>
                     <div className="max-w-40 w-full ">
                         <p className="text-xl">{friend.name}</p>
