@@ -1,6 +1,6 @@
-import AccentButton from "@/components/AccentButton";
 import FriendsFilter from "@/components/FriendsFilter";
 import DetailFriendsList from "@/components/DetailFriendsList";
+import Button from "@/components/Button";
 
 export default function Friends() {
     return (
@@ -11,7 +11,7 @@ export default function Friends() {
                     <input type="text"
                            className="bg-panel-dark border-3 border-line py-2 px-3 w-full max-w-64 focus:outline-3 focus:outline-accent-pale focus:outline-offset-2 placeholder-muted"
                            placeholder="Find people by name"/>
-                    <AccentButton className="text-lg py-1.5">Add friend</AccentButton>
+                    <Button>Add friend</Button>
                 </div>
             </div>
             <FriendsFilter/>

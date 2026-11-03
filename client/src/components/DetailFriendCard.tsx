@@ -1,4 +1,5 @@
 import {Friend} from "@/components/FriendCard";
+import Button from "@/components/Button";
 
 type DetailFriendCardProps = {
     friend: Friend;
@@ -25,8 +26,8 @@ export default function DetailFriendCard({friend}: DetailFriendCardProps) {
                     className="border-2 border-accent bg-ember font-small text-sm text-accent-light p-1 size-fit">lvl 10</span>
             </div>
             <div className="flex gap-3">
-                <button className="flex-1 border-3 border-ghost-line bg-ghost py-2 text-lg">Message</button>
-                <button className="flex-1 border-3 border-ghost-line bg-ghost py-2 text-lg">Profile</button>
+                <Button variant="ghost" className="flex-1 text-lg">Message</Button>
+                <Button variant="ghost" className="flex-1 text-lg">Profile</Button>
             </div>
         </div>
     )

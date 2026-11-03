@@ -1,11 +1,12 @@
 import AvatarIcon from "@/components/icons/AvatarIcon";
 import HeaderStat from "@/components/HeaderStat";
+import Button from "@/components/Button";
 
 export default function ProfileHeader() {
     return (
         <div className="bg-panel border-3 border-line p-4">
             <div className="flex justify-end">
-                <button className="border-3 border-line bg-panel-dark p-3">Edit profile</button>
+                <Button variant="dark">Edit profile</Button>
             </div>
             <div className="flex items-end justify-between">
                 <div className="flex items-end gap-3">

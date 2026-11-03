@@ -1,10 +1,8 @@
-import AccentButton from "@/components/AccentButton";
-
-function CreatePostButton({children}: { children: string }) {
-    return (
-        <button className="p-1 border-3 border-ghost-line bg-ghost">{children}</button>
-    )
-}
+import Button from "@/components/Button";
+import {
+    Music as MusicIcon,
+    Image as ImageIcon,
+} from 'pixelarticons/react'
 
 export default function CreatePostCard() {
     return (
@@ -14,10 +12,10 @@ export default function CreatePostCard() {
                       placeholder="What are you listening to tonight?"/>
             <div className="flex justify-between">
                 <div className="flex gap-2">
-                    <CreatePostButton>Attach track</CreatePostButton>
-                    <CreatePostButton>Image</CreatePostButton>
+                    <Button variant="ghost"><MusicIcon/> Attach track</Button>
+                    <Button variant="ghost"><ImageIcon/> Image</Button>
                 </div>
-                <AccentButton>Post</AccentButton>
+                <Button>Post</Button>
             </div>
         </div>
     )
