@@ -1,7 +1,5 @@
 import {ReactNode} from "react";
 
-export type FriendsTab = "online" | "all" | "requests";
-
 type FilterButtonProps = {
     children: ReactNode;
     action: () => void;
