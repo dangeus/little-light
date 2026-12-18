@@ -1,9 +1,4 @@
-export type Friend = {
-    name: string;
-    status: string;
-    avatarColor: `#${string}`;
-    isOnline: boolean;
-}
+import {Friend} from "@/data/friends";
 
 type FriendCardProps = {
     friend: Friend;

@@ -14,13 +14,13 @@ export default function FriendsFilter({activeTab, onTabChange}:FriendsFilterProp
 
     return (
         <div className="bg-panel border-3 border-line p-3 flex gap-4 text-xl">
-            <FilterButton isActive={activeTab === "all"} action={() => onTabChange("all")}>
+            <FilterButton isActive={activeTab === "all"} onClick={() => onTabChange("all")}>
                 All <span className="text-sm">{count}</span>
             </FilterButton>
-            <FilterButton isActive={activeTab === "online"} action={() => onTabChange("online")}>
+            <FilterButton isActive={activeTab === "online"} onClick={() => onTabChange("online")}>
                 Online <span className="text-green-500 text-sm">5</span>
             </FilterButton>
-            <FilterButton isActive={activeTab === "requests"} action={() => onTabChange("requests")}>
+            <FilterButton isActive={activeTab === "requests"} onClick={() => onTabChange("requests")}>
                 Requests <span className="text-sm bg-accent font-bold text-panel-dark size-5">3</span>
             </FilterButton>
         </div>

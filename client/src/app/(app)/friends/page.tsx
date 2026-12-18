@@ -1,14 +1,7 @@
-"use client"
-
-import FriendsFilter from "@/components/FriendsFilter";
-import DetailFriendsList from "@/components/DetailFriendsList";
 import Button from "@/components/Button";
-import {useState} from "react";
-import {FriendsTab} from "@/components/FilterButton";
+import FriendsContent from "@/components/FriendsContent";
 
 export default function Friends() {
-    const [activeTab, setActiveTab] = useState<FriendsTab>("all")
-
     return (
         <div className="flex flex-col gap-6">
             <div className="flex items-center justify-between">
@@ -20,10 +13,7 @@ export default function Friends() {
                     <Button>Add friend</Button>
                 </div>
             </div>
-            <FriendsFilter activeTab={activeTab} onTabChange={setActiveTab}/>
-            {activeTab === "all" && <DetailFriendsList/>}
-            {activeTab === "online" && <OnlineFriendsList/>}
-            {activeTab === "requests" && <DetailFriendsList/>}
+            <FriendsContent/>
         </div>
     )
 }
