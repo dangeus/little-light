@@ -53,10 +53,14 @@ export default function PostList() {
         }, ...prevPosts]);
     }
 
+    function deletePost(postId: number) {
+        setPosts(prevPosts => prevPosts.filter(post=> post.id !== postId))
+    }
+
     return (
         <div className="flex flex-col gap-6">
             <CreatePostCard onCreatePost={createPost}/>
-            {posts.map((post) => <PostCard key={post.id} post={post}/>)}
+            {posts.map((post) => <PostCard key={post.id} post={post} onDeletePost={deletePost}/>)}
         </div>
     )
 }
