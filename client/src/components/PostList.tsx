@@ -1,8 +1,11 @@
+"use client"
+
 import PostCard, {Post} from "@/components/PostCard";
 import CreatePostCard from "@/components/CreatePostCard";
+import {useState} from "react";
 
 export default function PostList() {
-    const posts: Post[] = [
+    const postsData: Post[] = [
         {
             id: 1,
             author: "Dangeus",
@@ -36,10 +39,24 @@ export default function PostList() {
         },
     ];
 
+    const [posts, setPosts] = useState<Post[]>(postsData)
+
+    function createPost(newPost: string) {
+        setPosts(prevPosts => [{
+            id: Math.max(0, ...prevPosts.map(post => post.id)) + 1,
+            author: "Dangeus",
+            time: "Today",
+            title: "",
+            text: newPost,
+            sparks: 0,
+            comments: 0,
+        }, ...prevPosts]);
+    }
+
     return (
         <div className="flex flex-col gap-6">
-            <CreatePostCard/>
-            {posts.map((post)=> <PostCard key={post.id} post={post}/>)}
+            <CreatePostCard onCreatePost={createPost}/>
+            {posts.map((post) => <PostCard key={post.id} post={post}/>)}
         </div>
     )
 }
